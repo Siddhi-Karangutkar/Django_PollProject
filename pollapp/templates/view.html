@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<br/>
+<h1>View Page</h1>
+<br/>
+<h2>Question : {{ data.question }}</h2>
+<form method="POST">
+    {% csrf_token %}
+    <input type="radio" name="choice" value="op1" checked=true />{{ data.op1 }}
+    <br/><br/>
+    <input type="radio" name="choice" value="op2" checked=true />{{ data.op2 }}
+    <br/><br/>
+    <input type="radio" name="choice" value="op3" checked=true />{{ data.op3 }}
+    <br/>
+    <br/>
+    <input type="submit" />
+</form>
+<br/>
+<h2>{{ msg }}</h2>
+{% endblock %}

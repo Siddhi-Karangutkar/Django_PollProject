@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<br/>
+<h1>Home Page</h1>
+<br/>
+
+{% for d in data %}
+    <h2>Question : {{ d.question }}</h2>
+    <br/>
+    <a href="{% url 'view' d.id %}"><button>View</button></a>
+    <a href="{% url 'result' d.id %}"><button>Result</button></a>
+{% endfor %}
+{% endblock %}
